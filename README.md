@@ -2,10 +2,10 @@
 
 # XReader-AppImage 🐧
 
-[![GitHub Downloads](https://img.shields.io/github/downloads/ArqamQazi/xreader-appimage/total?logo=github&label=GitHub%20Downloads)](https://github.com/ArqamQazi/xreader-appimage/releases/latest)
-[![CI Build Status](https://github.com/ArqamQazi/xreader-appimage/actions/workflows/appimage.yml/badge.svg)](https://github.com/ArqamQazi/xreader-appimage/releases/latest)
+[![GitHub Downloads](https://img.shields.io/github/downloads/pkgforge-dev/Xreader-AppImage/total?logo=github&label=GitHub%20Downloads)](https://github.com/pkgforge-dev/Xreader-AppImage/releases/latest)
+[![CI Build Status](https://github.com/pkgforge-dev/Xreader-AppImage/actions/workflows/appimage.yml/badge.svg)](https://github.com/pkgforge-dev/Xreader-AppImage/releases/latest)
 [![AnyLinux](https://img.shields.io/badge/AnyLinux-compatible-green?logo=linux&logoColor=white)](https://pkgforge-dev.github.io/Anylinux-AppImages/)
-[![Latest Stable Release](https://img.shields.io/github/v/release/ArqamQazi/xreader-appimage?display_name=release)](https://github.com/ArqamQazi/xreader-appimage/releases/latest)
+[![Latest Stable Release](https://img.shields.io/github/v/release/pkgforge-dev/Xreader-AppImage?display_name=release)](https://github.com/pkgforge-dev/Xreader-AppImage/releases/latest)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/linuxmint/xreader/master/data/icons/scalable/apps/xreader.svg" width="128" alt="XReader Logo" />
@@ -13,7 +13,7 @@
 
 | Latest Stable Release | Upstream URL |
 | :---: | :---: |
-| [Click here](https://github.com/ArqamQazi/xreader-appimage/releases/latest) | [Click here](https://github.com/linuxmint/xreader) |
+| [Click here](https://github.com/pkgforge-dev/Xreader-AppImage/releases/latest) | [Click here](https://github.com/linuxmint/xreader) |
 
 </div>
 
